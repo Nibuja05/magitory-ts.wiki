@@ -5,3 +5,4 @@ Magitory is a factorio mad that introduces the world of mana and magic to factor
 Explore different aspects below:
 
 * [Concepts](./ideas)
+* [Recipes](./recipes)
