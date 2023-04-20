@@ -3,4 +3,4 @@ See a full feature list below:
 
 ## Core Features
 
-* *Mana* as ressource
+* **Mana** as ressource
