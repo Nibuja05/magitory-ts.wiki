@@ -19,10 +19,21 @@ Many new recipes get added with Magitory. An overview below:
 
 ### Advanced Essences
 
-* _3_ Pure Mana + _5_ Wood --> _1_ **Nature Essence** [_Arcane Infuser_] ![production time](https://i.imgur.com/1KQzUxO.png) 6s
-* _3_ Pure Mana + _5_ Iron Plate --> _1_ **Metal Essence** [_Arcane Infuser_] ![production time](https://i.imgur.com/1KQzUxO.png) 6s
-* _3_ Pure Mana + _1_ Mana Crystal --> _1_ **Arcane Essence** [_Arcane Infuser_] ![production time](https://i.imgur.com/1KQzUxO.png) 6s
-* _3_ Pure Mana + _5_ Battery --> _1_ **Lightning Essence** [_Arcane Infuser_] ![production time](https://i.imgur.com/1KQzUxO.png) 6s
-* _3_ Pure Mana + _1_ Artifact --> _1_ **Mystic Essence** [_Arcane Infuser_] ![production time](https://i.imgur.com/1KQzUxO.png) 12s
-* _3_ Pure Mana + _1_ Void Shard --> _1_ **Void Essence** [_Arcane Infuser_] ![production time](https://i.imgur.com/1KQzUxO.png) 12s
+* _6_ Pure Mana + _5_ Wood --> _1_ **Nature Essence** [_Arcane Infuser_] ![production time](https://i.imgur.com/1KQzUxO.png) 6s
+* _6_ Pure Mana + _5_ Iron Plate --> _1_ **Metal Essence** [_Arcane Infuser_] ![production time](https://i.imgur.com/1KQzUxO.png) 6s
+* _6_ Pure Mana + _1_ Mana Crystal --> _1_ **Arcane Essence** [_Arcane Infuser_] ![production time](https://i.imgur.com/1KQzUxO.png) 6s
+* _6_ Pure Mana + _5_ Battery --> _1_ **Lightning Essence** [_Arcane Infuser_] ![production time](https://i.imgur.com/1KQzUxO.png) 6s
+* _6_ Pure Mana + _1_ Artifact --> _1_ **Mystic Essence** [_Arcane Infuser_] ![production time](https://i.imgur.com/1KQzUxO.png) 12s
+* _6_ Pure Mana + _1_ Void Shard --> _1_ **Void Essence** [_Arcane Infuser_] ![production time](https://i.imgur.com/1KQzUxO.png) 12s
+
+### Science Packs
+
+* _3_ Pure Mana + _3_ Stone --> _1_ **Elemental Pack** [_Arcane Infuser_] ![production time](https://i.imgur.com/1KQzUxO.png) 3s
+...
+
+
+### Magic Induction
+
+
+
 
